@@ -1,0 +1,16 @@
+{
+  "name": "1.2 玩转风变课灵小馆的副本",
+  "description": "",
+  "version": "1.0.0",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/488d04a9/aWHk1jAzQ6rRmXsatc3dF.webp.png"
+}

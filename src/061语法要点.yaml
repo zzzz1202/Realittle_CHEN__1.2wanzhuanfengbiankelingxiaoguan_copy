@@ -1,0 +1,45 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 语法要点
+  
+  背景颜色: 白
+ 
+  脚标: true
+
+  内容:
+    #要点1
+    - 故事:
+      - 布局: 
+          可视宽度: 大
+      - 图片:
+          路径: https://static.cleword.cn/uploads/488d04a9/-xaroxUOovV1xP_Xu3wGj.webp.png
+          对齐: 居中
+    #要点2
+    - 故事:
+      - 布局: 
+          可视宽度: 大
+      - 图片:
+          路径: https://static.cleword.cn/uploads/488d04a9/MFYKx7WPHnOvoZ-uxnhmN.webp.png
+          对齐: 居中
+    #要点3
+    - 故事:
+      - 布局: 
+          可视宽度: 大
+      - 图片:
+          路径: https://static.cleword.cn/uploads/488d04a9/Brlhk5tUwWgZ3UpIgfcJ3.webp.png
+          对齐: 居中
+    #要点4
+    - 故事:
+      - 布局: 
+          可视宽度: 大
+      - 图片:
+          路径: https://static.cleword.cn/uploads/488d04a9/MDa9VIQBZrm6u7s2Y6Ego.webp.png
+          对齐: 居中
+    #要点5
+    - 故事:
+      - 布局: 
+          可视宽度: 大
+      - 图片:
+          路径: https://static.cleword.cn/uploads/488d04a9/tri8rtu9koJYS-SowXxqb.webp.png
+          对齐: 居中

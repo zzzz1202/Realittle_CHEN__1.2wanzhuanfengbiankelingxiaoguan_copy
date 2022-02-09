@@ -1,0 +1,83 @@
+$schema: Dialog
+
+对话:
+  标题: 主课堂
+  
+  大纲列表:
+
+    - 标题: 1.入门！拥有课程项目
+      等级: 1
+    - 标题: 1.1注册账号
+      等级: 2
+    
+    - 标题: 1.2创建项目
+      等级: 2
+    - 标题: 2.了解！探索创作界面
+      等级: 1  
+    - 标题: 2.1功能栏
+      等级: 2
+    - 标题: 2.2文件栏
+      等级: 2
+    - 标题: 2.3预览和发布栏
+      等级: 2
+
+    - 标题: 3.应用！开始课程创作
+      等级: 1
+    
+    - 标题: 3.1如何使用YAML语法
+      等级: 2
+    
+    - 标题: 3.2各类语法的使用及效果
+      等级: 2
+   
+    - 标题: 4.如何发布课程
+      等级: 1
+    - 标题: 5.如何查看课程数据
+      等级: 1
+
+      
+  人物列表:
+    - 姓名: 课小灵
+      地址: https://static.cleword.cn/uploads/488d04a9/U7XG0nrjLwzqTqoFW8oor.webp.png
+
+
+    - 姓名: 大乾
+      方向: right
+      地址: https://static.cleword.cn/uploads/488d04a9/mCRdHVPgehyGSt_AZDJBE.webp.png
+
+    - 姓名: 瑞秋
+      方向: right
+      地址: https://static.cleword.cn/uploads/488d04a9/w-9PnHkfFVgkqP1ejA-50.webp.png
+    
+  
+  内容:
+    
+    - 发言:
+        谁: 大乾
+        说:          
+        - 什么锦囊这么厉害？
+    - 发言:
+        谁: 课小灵
+        说:          
+        - 其实就是一个语法的说明文档，大家可以直接复制其中的语法到课程项目的创作栏进行编辑，点击获取锦囊。
+   
+    - 内嵌:
+        链接: https://forchangesz.feishu.cn/docs/doccn5yyhywyFJogrEh1WdhEx2e#wgHVmV
+        对齐: 居左
+        说明: 课灵语法手册
+    - 旁白: 语法手册中代码块可以直接复制到创作平台使用 
+    - 发言:
+        谁: 课小灵
+        说:
+           - |
+              快来注册你的课程账号吧，点击[课程链接](https://cleword.cn/) 操作！
+    - 发言:
+        谁: 大乾
+        说:          
+        - 什么锦囊这么厉害？
+    - 发言:
+        谁: 课小灵
+        说:          
+        - 其实就是一个语法的说明文档，大家可以直接复制其中的语法到课程项目的创作栏进行编辑。
+        - 点击获取锦囊[课灵语法手册](https://forchangesz.feishu.cn/docs/doccn5yyhywyFJogrEh1WdhEx2e#wgHVmV)
+    - 旁白: 语法手册中代码块可以直接复制到创作平台使用   
